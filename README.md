@@ -108,11 +108,10 @@ The dashboard builds its views from the notebook itself:
 
 | Member | Responsibilities |
 |---|---|
-| Naeem Ul Rehman (23F-0690) | Phase 1 cleaning, Phase 3 feature engineering, `src/` modules |
-| Ubaid Ullah (23F-0704) | Phase 2 EDA, Phase 4 modeling, dashboard |
+| Naeem Ul Rehman (23F-0690) | Phase 1 cleaning, Phase 3 feature engineering, `src/` modules, dashboard|
+| Ubaid Ullah (23F-0704) | Phase 2 EDA, Phase 4 modeling,|
 | Both | Phase 5 evaluation, Phase 6 documentation, report, viva |
 
-Commit history is inspected for contributions from every member — commit your own parts from your own GitHub accounts.
 
 ### Dashboard design
 The Streamlit dashboard uses the *Aurora-Sky* theme (navy / sky blue / white): right-hand control deck, animated hero, phase timeline, glass and bento cards. Styling lives in `dashboard/theme.py` and `dashboard/.streamlit/config.toml`; the analysis logic is unchanged.
