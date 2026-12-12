@@ -1,0 +1,3 @@
+fit,OLS coef INCOME (per 100k),OLS t-stat INCOME,OLS max prediction,OLS min prediction,Logit coef INCOME
+all rows,0.000368,1.74607,0.619923,-0.066123,0.001877
+without top-20 incomes,-0.002152,-3.311002,0.288847,-0.068666,-0.030521

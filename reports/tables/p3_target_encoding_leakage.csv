@@ -1,0 +1,3 @@
+encoding,train_AUC,validation_AUC,optimism (train - val)
+naive (fit & apply on same rows),0.663,0.6071,0.0559
+in-fold cross-fitted TargetEncoder,0.5961,0.6075,-0.0114

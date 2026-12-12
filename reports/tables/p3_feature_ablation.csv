@@ -1,0 +1,3 @@
+feature set,cv_auc_mean,cv_auc_std,cv_pr_auc
+raw cleaned features,0.7475,0.0056,0.2243
+raw + 16 engineered features,0.7496,0.0063,0.2283

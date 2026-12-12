@@ -1,0 +1,4 @@
+strategy,cv_auc_mean,cv_auc_std
+median,0.7249,0.0067
+median + indicator flags,0.7341,0.0085
+iterative + indicator flags,0.7384,0.0093

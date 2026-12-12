@@ -1,0 +1,25 @@
+column,reason,pct_missing
+FLAG_MOBIL,near-zero variance (top value 100.000%),0.0
+YEARS_BUILD_AVG,missing 66.5% > 60%,66.51
+COMMONAREA_AVG,missing 69.9% > 60%,69.88
+FLOORSMIN_AVG,missing 67.9% > 60%,67.89
+LIVINGAPARTMENTS_AVG,missing 68.4% > 60%,68.38
+NONLIVINGAPARTMENTS_AVG,missing 69.4% > 60%,69.44
+YEARS_BUILD_MODE,missing 66.5% > 60%,66.51
+COMMONAREA_MODE,missing 69.9% > 60%,69.88
+FLOORSMIN_MODE,missing 67.9% > 60%,67.89
+LIVINGAPARTMENTS_MODE,missing 68.4% > 60%,68.38
+NONLIVINGAPARTMENTS_MODE,missing 69.4% > 60%,69.44
+YEARS_BUILD_MEDI,missing 66.5% > 60%,66.51
+COMMONAREA_MEDI,missing 69.9% > 60%,69.88
+FLOORSMIN_MEDI,missing 67.9% > 60%,67.89
+LIVINGAPARTMENTS_MEDI,missing 68.4% > 60%,68.38
+NONLIVINGAPARTMENTS_MEDI,missing 69.4% > 60%,69.44
+FONDKAPREMONT_MODE,missing 68.4% > 60%,68.4
+FLAG_DOCUMENT_2,near-zero variance (top value 99.997%),0.0
+FLAG_DOCUMENT_4,near-zero variance (top value 99.992%),0.0
+FLAG_DOCUMENT_7,near-zero variance (top value 99.984%),0.0
+FLAG_DOCUMENT_10,near-zero variance (top value 99.999%),0.0
+FLAG_DOCUMENT_12,near-zero variance (top value 100.000%),0.0
+FLAG_DOCUMENT_17,near-zero variance (top value 99.974%),0.0
+FLAG_DOCUMENT_21,near-zero variance (top value 99.967%),0.0

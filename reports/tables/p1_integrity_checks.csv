@@ -1,0 +1,13 @@
+check,value
+duplicate SK_ID_CURR (train),0
+fully duplicated rows (train),0
+SK_ID_CURR overlap train/test,0
+TARGET missing,0
+"TARGET values outside {0,1}",0
+columns in train not in test,['TARGET']
+DAYS_EMPLOYED == 365243 (train),55374
+DAYS_EMPLOYED == 365243 (test),9274
+CODE_GENDER == 'XNA' (train),4
+ORGANIZATION_TYPE == 'XNA' (train),55374
+NAME_FAMILY_STATUS == 'Unknown' (train),2
+max AMT_INCOME_TOTAL (train),117000000.0

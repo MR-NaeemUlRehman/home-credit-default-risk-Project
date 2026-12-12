@@ -1,0 +1,19 @@
+# Data (download from Google Classroom - see README)
+data/
+*.csv
+*.csv.gz
+*.parquet
+!reports/tables/*.csv
+!reports/submission.csv
+
+# Large binaries
+models/*.joblib
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store

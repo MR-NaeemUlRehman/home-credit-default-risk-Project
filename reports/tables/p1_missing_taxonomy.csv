@@ -1,0 +1,71 @@
+column,n_missing,pct_missing,dtype,max_cramers_v,type,evidence,default_rate_missing,default_rate_present,missing_is_predictive
+COMMONAREA_MODE,214865,69.87,float64,0.082,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0857,0.0691,True
+COMMONAREA_AVG,214865,69.87,float64,0.082,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0857,0.0691,True
+COMMONAREA_MEDI,214865,69.87,float64,0.082,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0857,0.0691,True
+NONLIVINGAPARTMENTS_AVG,213514,69.43,float64,0.083,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0858,0.0691,True
+NONLIVINGAPARTMENTS_MODE,213514,69.43,float64,0.083,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0858,0.0691,True
+NONLIVINGAPARTMENTS_MEDI,213514,69.43,float64,0.083,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0858,0.0691,True
+FONDKAPREMONT_MODE,210295,68.39,object,0.085,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0862,0.0689,True
+LIVINGAPARTMENTS_AVG,210199,68.35,float64,0.085,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0862,0.0689,True
+LIVINGAPARTMENTS_MEDI,210199,68.35,float64,0.085,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0862,0.0689,True
+LIVINGAPARTMENTS_MODE,210199,68.35,float64,0.085,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0862,0.0689,True
+FLOORSMIN_MODE,208642,67.85,float64,0.086,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0863,0.0689,True
+FLOORSMIN_MEDI,208642,67.85,float64,0.086,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0863,0.0689,True
+FLOORSMIN_AVG,208642,67.85,float64,0.086,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0863,0.0689,True
+YEARS_BUILD_MODE,204488,66.5,float64,0.09,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0868,0.0687,True
+YEARS_BUILD_MEDI,204488,66.5,float64,0.09,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0868,0.0687,True
+YEARS_BUILD_AVG,204488,66.5,float64,0.09,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0868,0.0687,True
+OWN_CAR_AGE,202929,65.99,float64,1.0,Structural,Only car owners have a car age (missing <=> FLAG_OWN_CAR = 'N'),0.085,0.0724,True
+LANDAREA_AVG,182590,59.38,float64,0.095,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0882,0.0698,True
+LANDAREA_MODE,182590,59.38,float64,0.095,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0882,0.0698,True
+LANDAREA_MEDI,182590,59.38,float64,0.095,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0882,0.0698,True
+BASEMENTAREA_MODE,179943,58.52,float64,0.102,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0891,0.0689,True
+BASEMENTAREA_MEDI,179943,58.52,float64,0.102,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0891,0.0689,True
+BASEMENTAREA_AVG,179943,58.52,float64,0.102,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0891,0.0689,True
+EXT_SOURCE_1,173378,56.38,float64,0.195,MAR,Missingness depends on observed covariates (max Cramer's V = 0.20),0.0852,0.075,True
+NONLIVINGAREA_MEDI,169682,55.18,float64,0.113,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0903,0.0689,True
+NONLIVINGAREA_MODE,169682,55.18,float64,0.113,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0903,0.0689,True
+NONLIVINGAREA_AVG,169682,55.18,float64,0.113,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0903,0.0689,True
+ELEVATORS_MEDI,163891,53.3,float64,0.117,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.091,0.069,True
+ELEVATORS_AVG,163891,53.3,float64,0.117,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.091,0.069,True
+ELEVATORS_MODE,163891,53.3,float64,0.117,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.091,0.069,True
+WALLSMATERIAL_MODE,156341,50.84,object,0.115,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0913,0.0698,True
+APARTMENTS_MEDI,156061,50.75,float64,0.116,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0915,0.0696,True
+APARTMENTS_MODE,156061,50.75,float64,0.116,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0915,0.0696,True
+APARTMENTS_AVG,156061,50.75,float64,0.116,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0915,0.0696,True
+ENTRANCES_MODE,154828,50.35,float64,0.118,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0918,0.0695,True
+ENTRANCES_MEDI,154828,50.35,float64,0.118,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0918,0.0695,True
+ENTRANCES_AVG,154828,50.35,float64,0.118,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0918,0.0695,True
+LIVINGAREA_AVG,154350,50.19,float64,0.116,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0914,0.07,True
+LIVINGAREA_MEDI,154350,50.19,float64,0.116,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0914,0.07,True
+LIVINGAREA_MODE,154350,50.19,float64,0.116,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0914,0.07,True
+HOUSETYPE_MODE,154297,50.18,object,0.116,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0915,0.0699,True
+FLOORSMAX_MEDI,153020,49.76,float64,0.117,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0919,0.0697,True
+FLOORSMAX_AVG,153020,49.76,float64,0.117,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0919,0.0697,True
+FLOORSMAX_MODE,153020,49.76,float64,0.117,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0919,0.0697,True
+YEARS_BEGINEXPLUATATION_MODE,150007,48.78,float64,0.118,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.092,0.0699,True
+YEARS_BEGINEXPLUATATION_MEDI,150007,48.78,float64,0.118,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.092,0.0699,True
+YEARS_BEGINEXPLUATATION_AVG,150007,48.78,float64,0.118,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.092,0.0699,True
+TOTALAREA_MODE,148431,48.27,float64,0.119,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0923,0.0699,True
+EMERGENCYSTATE_MODE,145755,47.4,object,0.119,Structural,Building/apartment block not surveyed for this applicant (block-wise co-missing),0.0926,0.07,True
+OCCUPATION_TYPE,96391,31.35,object,0.694,Structural,Pensioners / unemployed have no occupation or employment length,0.0651,0.0879,True
+EXT_SOURCE_3,60965,19.83,float64,0.045,MCAR,No association with observed covariates (max Cramer's V = 0.05),0.0931,0.0777,True
+YEARS_EMPLOYED,55374,18.01,float64,1.0,Structural,Pensioners / unemployed have no occupation or employment length,0.054,0.0866,True
+AMT_REQ_CREDIT_BUREAU_QRT,41519,13.5,float64,0.042,MCAR,No association with observed covariates (max Cramer's V = 0.04),0.1034,0.0772,True
+AMT_REQ_CREDIT_BUREAU_MON,41519,13.5,float64,0.042,MCAR,No association with observed covariates (max Cramer's V = 0.04),0.1034,0.0772,True
+AMT_REQ_CREDIT_BUREAU_YEAR,41519,13.5,float64,0.042,MCAR,No association with observed covariates (max Cramer's V = 0.04),0.1034,0.0772,True
+AMT_REQ_CREDIT_BUREAU_DAY,41519,13.5,float64,0.042,MCAR,No association with observed covariates (max Cramer's V = 0.04),0.1034,0.0772,True
+AMT_REQ_CREDIT_BUREAU_HOUR,41519,13.5,float64,0.042,MCAR,No association with observed covariates (max Cramer's V = 0.04),0.1034,0.0772,True
+AMT_REQ_CREDIT_BUREAU_WEEK,41519,13.5,float64,0.042,MCAR,No association with observed covariates (max Cramer's V = 0.04),0.1034,0.0772,True
+NAME_TYPE_SUITE,1292,0.42,object,0.028,MCAR,No association with observed covariates (max Cramer's V = 0.03),0.0542,0.0808,True
+OBS_60_CNT_SOCIAL_CIRCLE,1021,0.33,float64,0.178,MAR,Missingness depends on observed covariates (max Cramer's V = 0.18),0.0353,0.0809,True
+DEF_60_CNT_SOCIAL_CIRCLE,1021,0.33,float64,0.178,MAR,Missingness depends on observed covariates (max Cramer's V = 0.18),0.0353,0.0809,True
+OBS_30_CNT_SOCIAL_CIRCLE,1021,0.33,float64,0.178,MAR,Missingness depends on observed covariates (max Cramer's V = 0.18),0.0353,0.0809,True
+DEF_30_CNT_SOCIAL_CIRCLE,1021,0.33,float64,0.178,MAR,Missingness depends on observed covariates (max Cramer's V = 0.18),0.0353,0.0809,True
+EXT_SOURCE_2,660,0.21,float64,0.007,MCAR,No association with observed covariates (max Cramer's V = 0.01),0.0788,0.0807,False
+AMT_GOODS_PRICE,278,0.09,float64,0.093,MAR,Missingness depends on observed covariates (max Cramer's V = 0.09),0.0755,0.0807,False
+CODE_GENDER,4,0.0,object,0.011,MCAR,No association with observed covariates (max Cramer's V = 0.01),0.0,0.0807,False
+NAME_FAMILY_STATUS,2,0.0,object,0.011,MCAR,No association with observed covariates (max Cramer's V = 0.01),0.0,0.0807,False
+AMT_ANNUITY,12,0.0,float64,0.005,MCAR,No association with observed covariates (max Cramer's V = 0.01),0.0,0.0807,False
+CNT_FAM_MEMBERS,2,0.0,float64,0.011,MCAR,No association with observed covariates (max Cramer's V = 0.01),0.0,0.0807,False
+DAYS_LAST_PHONE_CHANGE,1,0.0,float64,0.01,MCAR,No association with observed covariates (max Cramer's V = 0.01),0.0,0.0807,False

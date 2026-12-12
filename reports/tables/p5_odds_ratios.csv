@@ -1,0 +1,31 @@
+feature,block,coef,odds_ratio,effect
+AMT_ANNUITY,skewed,1.0085,2.7414,raises default odds
+missingindicator_GOODS_CREDIT_RATIO,num,0.794,2.2122,raises default odds
+FLAG_DOCUMENT_3,num,0.4631,1.589,raises default odds
+FLAG_DOCUMENT_5,num,0.4451,1.5606,raises default odds
+FLAG_DOCUMENT_20,num,0.4138,1.5125,raises default odds
+FLAG_DOCUMENT_6,num,0.4067,1.5018,raises default odds
+NAME_EDUCATION_TYPE_Lower secondary,ohe,0.3607,1.4343,raises default odds
+REGION_RATING_CLIENT_W_CITY,num,0.3214,1.379,raises default odds
+APARTMENTS_AVG,num,0.3098,1.3631,raises default odds
+BASEMENTAREA_MEDI,num,0.2751,1.3167,raises default odds
+FLAG_DOCUMENT_8,num,0.2595,1.2963,raises default odds
+NAME_EDUCATION_TYPE_Secondary / secondary special,ohe,0.257,1.293,raises default odds
+NAME_INCOME_TYPE_infrequent_sklearn,ohe,0.2387,1.2696,raises default odds
+ELEVATORS_MODE,num,0.2228,1.2496,raises default odds
+REG_CITY_NOT_LIVE_CITY,num,0.204,1.2263,raises default odds
+EXT_SOURCE_1,num,-1.0305,0.3568,lowers default odds
+AMT_GOODS_PRICE,skewed,-0.8687,0.4195,lowers default odds
+NAME_EDUCATION_TYPE_infrequent_sklearn,ohe,-0.7122,0.4906,lowers default odds
+FLAG_DOCUMENT_15,num,-0.7074,0.4929,lowers default odds
+CREDIT_TERM,num,-0.6217,0.537,lowers default odds
+NAME_INCOME_TYPE_Pensioner,ohe,-0.6095,0.5436,lowers default odds
+FLAG_DOCUMENT_13,num,-0.5782,0.5609,lowers default odds
+EXT_SOURCE_3,num,-0.5065,0.6026,lowers default odds
+AMT_CREDIT,skewed,-0.4528,0.6359,lowers default odds
+FLAG_DOCUMENT_14,num,-0.3788,0.6847,lowers default odds
+EXT_SOURCE_2,num,-0.3583,0.6989,lowers default odds
+FLAG_EMP_PHONE,num,-0.337,0.7139,lowers default odds
+FLAG_CONT_MOBILE,num,-0.3095,0.7338,lowers default odds
+FLAG_DOCUMENT_16,num,-0.2767,0.7583,lowers default odds
+REG_REGION_NOT_LIVE_REGION,num,-0.2583,0.7723,lowers default odds

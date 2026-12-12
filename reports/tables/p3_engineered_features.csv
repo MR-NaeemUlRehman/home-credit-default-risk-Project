@@ -1,0 +1,17 @@
+feature,rationale,pct_missing,univariate_AUC,direction
+EXT_SOURCE_PROD,Product of the scores - sharply penalises any low score.,64.41,0.739,- risk
+EXT_SOURCE_MEAN,Average of the three external bureau scores (strongest raw signals).,0.06,0.7149,- risk
+EXT_SOURCE_MIN,Worst external score - a single bad bureau view is a red flag.,0.06,0.6889,- risk
+AGE_AT_LOAN_END,Applicant age when the loan would be fully repaid.,0.0,0.5846,- risk
+GOODS_CREDIT_RATIO,Goods price / credit (loan-to-value proxy); <1 means fees/insurance were financed.,0.09,0.5708,- risk
+EMPLOYED_TO_AGE_RATIO,Share of adult life in current job - employment stability.,17.94,0.5692,- risk
+EXT_SOURCE_STD,Disagreement between bureaus - uncertainty about the applicant.,12.0,0.548,+ risk
+REGION_MISMATCH_COUNT,How many home/work/registration region mismatches exist.,0.0,0.5383,+ risk
+CREDIT_TERM,Annuity / credit = repayment speed; its inverse approximates the number of monthly instalments.,0.0,0.5315,+ risk
+EXT_SOURCE_N_MISSING,How many bureau scores are absent (thin credit file).,0.0,0.5266,+ risk
+ANNUITY_INCOME_RATIO,Debt-service-to-income: share of yearly income consumed by the instalment.,0.0,0.5213,+ risk
+SOCIAL_CIRCLE_DEFAULT_RATE,Share of social-circle contacts that defaulted (30 DPD).,0.33,0.5192,+ risk
+INCOME_PER_PERSON,Household income divided by family size - real disposable capacity.,0.0,0.5185,- risk
+BUREAU_ENQUIRIES_TOTAL,Total credit-bureau enquiries in the last year (credit hunger).,13.56,0.515,+ risk
+DOCUMENT_COUNT,Number of documents supplied (FLAG_DOCUMENT_* sum).,0.0,0.5116,+ risk
+CREDIT_INCOME_RATIO,Loan size relative to income (leverage); higher = harder to repay.,0.0,0.5,- risk

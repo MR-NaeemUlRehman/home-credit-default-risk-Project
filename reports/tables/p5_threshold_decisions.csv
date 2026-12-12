@@ -1,0 +1,4 @@
+threshold,approved,rejected,defaulters caught (TP),defaulters approved (FN),good customers rejected (FP),recall,precision,expected cost / applicant
+default 0.50,45968,159,94,3630,65,0.0252,0.5912,0.3949
+F1-optimal 0.139,38817,7310,1761,1963,5549,0.4729,0.2409,0.3331
+cost-optimal 0.180,41298,4829,1371,2353,3458,0.3682,0.2839,0.33
